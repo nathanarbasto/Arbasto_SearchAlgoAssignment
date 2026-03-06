@@ -1,0 +1,9 @@
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\bin\Debug\AliacSearchAlgo.exe
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\bin\Debug\AliacSearchAlgo.pdb
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\obj\Debug\AliacSearchAlgo.csproj.AssemblyReference.cache
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\obj\Debug\AliacSearchAlgo.Form1.resources
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\obj\Debug\AliacSearchAlgo.Properties.Resources.resources
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\obj\Debug\AliacSearchAlgo.csproj.GenerateResource.cache
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\obj\Debug\AliacSearchAlgo.csproj.CoreCompileInputs.cache
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\obj\Debug\AliacSearchAlgo.exe
+C:\Users\natha\Documents\CCS Classes\Masters Files\IS1\SearchAlgorithm\AliacSearchAlgo\obj\Debug\AliacSearchAlgo.pdb
